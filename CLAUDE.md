@@ -1,6 +1,6 @@
 # CLAUDE.md: autumn-plugin-carousel
 
-A carousel widget pack for Autumn (`autumn-web` 0.10).
+A carousel widget pack for Autumn (`autumn-web` 0.12).
 
 ## Layout
 

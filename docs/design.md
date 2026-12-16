@@ -254,7 +254,7 @@ Rules:
 - AC-16: Each public widget variant has a story. Slugs start with
   `carousel-`.
 - AC-17: `CarouselPlugin` installs the pack. It serves `carousel.css` and
-  `carousel.js`. It declares `autumn-web` 0.10.
+  `carousel.js`. It declares `autumn-web` 0.12.
 
 ### Browser
 
