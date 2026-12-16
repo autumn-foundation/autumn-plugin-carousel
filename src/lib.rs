@@ -68,7 +68,7 @@ pub use slide::Slide;
 pub const PACK_NAME: &str = "carousel";
 
 /// The `autumn-web` versions that this crate supports.
-pub const AUTUMN_WEB_RANGE: &str = "0.10";
+pub const AUTUMN_WEB_RANGE: &str = "0.12";
 
 /// The pack CSS and JS.
 pub static ASSETS: PluginAssets = PluginAssets::from_files(

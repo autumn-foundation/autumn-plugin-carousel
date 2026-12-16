@@ -12,7 +12,7 @@ categories = ["web-programming", "accessibility"]
 include = ["/src/**", "/README.md", "/LICENSE", "/CHANGELOG.md"]
 
 [dependencies]
-autumn-web = { version = "0.10", default-features = false, features = ["maud"] }
+autumn-web = { version = "0.12", default-features = false, features = ["maud"] }
 maud = "0.27"
 thiserror = "2"
 

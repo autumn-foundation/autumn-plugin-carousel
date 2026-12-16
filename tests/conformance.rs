@@ -82,7 +82,7 @@ fn ac17_the_plugin_declares_its_contract() {
     );
     assert!(
         matches!(
-            evaluate(&contract, "0.11.0"),
+            evaluate(&contract, "0.13.0"),
             ContractVerdict::Incompatible(_)
         ),
         "the contract must not admit the next minor series"

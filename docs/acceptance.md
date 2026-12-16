@@ -43,7 +43,7 @@ Test files: `M` = `tests/markup.rs`, `P` = `tests/properties.rs`,
 |---|---|
 | AC-15 | C `ac15_the_pack_passes_static_conformance`: `widget-pack-name`, `widget-stories`, `widget-class-names`, `widget-markup-csp`, `widget-tokens`, `widget-scripts` pass |
 | AC-16 | C `ac16_each_variant_has_a_story`: slideshow, auto rotation, rail, gallery, numbers |
-| AC-17 | C `ac17_the_bundle_holds_the_css_and_js`, `ac17_the_plugin_serves_the_assets`, `ac17_the_plugin_declares_its_contract` (`evaluate` gives `Compatible` for 0.10, `Incompatible` for 0.11), `ac17_installing_twice_is_safe`, `ac17_head_links_the_pack_assets` |
+| AC-17 | C `ac17_the_bundle_holds_the_css_and_js`, `ac17_the_plugin_serves_the_assets`, `ac17_the_plugin_declares_its_contract` (`evaluate` gives `Compatible` for 0.12, `Incompatible` for 0.13), `ac17_installing_twice_is_safe`, `ac17_head_links_the_pack_assets` |
 
 ## Browser
 
